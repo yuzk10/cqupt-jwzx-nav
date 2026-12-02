@@ -97,6 +97,6 @@
     }
   ],
   "deadlines": [],
-  "lastUpdate": "2026-12-01 14:48:04",
+  "lastUpdate": "2026-12-02 20:32:02",
   "fetchStatus": "partial: semester 抓取失败: HTTPConnectionPool(host='jwzx.cqupt.edu.cn', port=80): Max retries exceeded with url: /indexold.php (Caused by NewConnectionError(\"HTTPConnection(host='jwzx.cqupt.edu.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable\")); notices 抓取失败: HTTPConnectionPool(host='jwzx.cqupt.edu.cn', port=80): Max retries exceeded with url: /jwgw/list.php (Caused by NewConnectionError(\"HTTPConnection(host='jwzx.cqupt.edu.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
 }
